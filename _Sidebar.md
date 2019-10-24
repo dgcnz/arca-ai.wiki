@@ -3,7 +3,7 @@
 * [FAQ](https://github.com/dgcnz/arca-ai/wiki/FAQ)
 
 **ARCA-AI**
-* **[Overview](https://github.com/dgcnz/arca-ai/wiki/Overview)**
+* [Overview](https://github.com/dgcnz/arca-ai/wiki/Overview)
 
 **Entities**
 * [Sensor](https://github.com/dgcnz/arca-ai/wiki/Sensor) 
