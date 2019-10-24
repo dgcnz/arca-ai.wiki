@@ -4,9 +4,7 @@
 
 **ARCA-AI**
 * [Overview](https://github.com/dgcnz/arca-ai/wiki/Overview)
-* [Agent](https://github.com/dgcnz/arca-ai/wiki/Agent)
-* [Information](https://github.com/dgcnz/arca-ai/wiki/Information)
-* [Entities](https://github.com/dgcnz/arca-ai/wiki/Entities)
+* Entities
    * [Sensor](https://github.com/dgcnz/arca-ai/wiki/Sensor)
       * [Audition](https://github.com/dgcnz/arca-ai/wiki/Audition)
    * [Interpreter](https://github.com/dgcnz/arca-ai/wiki/Interpreter)
