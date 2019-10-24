@@ -1,8 +1,11 @@
-## The big picture
+## The big picture: The architecture
+
+One of the main objectives of this project was to devise a way to organize and segment the code such that it made sense 1) _conceptually_ and 2) _programatically_. For the first condition, such architecture was and had to be inspired by what we knew or the intuition we had from the workings of the brain. We're not claiming, by any means, that such an ambition was reached, but that it inspired the exercise of thought in this matter. For the latter, it had to be implementable, obviously, but also maintainable or even efficient. Threading, Events, Message Passing and other techniques were used to achieve this behavior in a modular fashion. Class Inheritance allowed the immediate interfaces (i.e. the Audition sensor) to be fairly simple and restrained to their unique properties while hiding the aforementioned details (Threading, etc.) in the parent classes (i.e. the Sensor base class). On top of that, the Agent class encompassed a collection of Sensors, Interpreters, Models and Actuators (we'll call the `Components`) and allowed non-redundant and centralized message passing between them (this aids debugging too).
 
 ![The path of Information](https://github.com/dgcnz/arca-ai/blob/dev/docs/figures/infopath.png)
 
 ## Agent
+
 The `Agent` class serves to englobe, centralize and simplify inter-component communication to ensure its validity. It also provides a comprehensive and unified interface that Observers can use to query and interact with Agent's components and Developers can use to easily set up a component network for their AI.
 
 ## Information
